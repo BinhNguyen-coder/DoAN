@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Nhà Giả Kim",
+    "author": "Paulo Coelho",
+    "image": "/images/List-SanPham/nhagiakim.jpg",
+    "oldPrice": "129.000đ",
+    "salePercent": "-20%",
+    "currentPrice": "109.000đ"
+  },
+  {
+    "id": 2,
+    "title": "Đắc Nhân Tâm",
+    "author": "Dale Carnegie",
+    "image": "/images/List-SanPham/dacnhantam.jpg",
+    "oldPrice": "100.000đ",
+    "salePercent": "-10%",
+    "currentPrice": "90.000đ"
+  },
+  {
+    "id": 3,
+    "title": "Cánh Đồng Bất Tận",
+    "author": "Nguyễn Ngọc Tư",
+    "image": "/images/List-SanPham/canhdongbattan.jpg",
+    "oldPrice": "130.000đ",
+    "salePercent": "-28%",
+    "currentPrice": "90.000đ"
+  },
+  {
+    "id": 4,
+    "title": "Nghĩ Giàu Làm Giàu",
+    "author": "Napoleon Hill",
+    "image": "/images/List-SanPham/nghigiaulamgiau.jpg",
+    "oldPrice": "110.000đ",
+    "salePercent": "-30%",
+    "currentPrice": "77.000đ"
+  },
+  {
+    "id": 5,
+    "title": "Chiến Thắng Con Quỷ Trong Bạn",
+    "author": "Napoleon Hill",
+    "image": "/images/List-SanPham/ctcqtb.jpg",
+    "oldPrice": "138.000đ",
+    "salePercent": "-25%",
+    "currentPrice": "103.500đ"
+  },
+  {
+    "id": 6,
+    "title": "Combo Nghĩ Giàu Làm Giàu + Chiến Thắng Con Quỷ Trong Bạn",
+    "author": "Napoleon Hill",
+    "image": "/images/List-SanPham/combo1.jpg",
+    "oldPrice": "248.000đ",
+    "salePercent": "-27%",
+    "currentPrice": "180.500đ"
+  },
+  {
+    "id": 7,
+    "title": "38 Bức Thư Rockefeller Viết Cho Con Trai",
+    "author": "Thanh Hương",
+    "image": "/images/List-SanPham/38lathu.jpg",
+    "oldPrice": "138.000đ",
+    "salePercent": "-25%",
+    "currentPrice": "103.000đ"
+  },
+  {
+    "id": 8,
+    "title": "Combo Tư Duy Mở + Tư Duy Ngược",
+    "author": "Nguyễn Anh Dũng",
+    "image": "/images/List-SanPham/combo2.jpg",
+    "oldPrice": "277.000đ",
+    "salePercent": "-25%",
+    "currentPrice": "207.500đ"
+  },
+  {
+    "id": 9,
+    "title": "Combo Harry Potter (Trọn Bộ 7 Cuốn)",
+    "author": "J.K.Rowling",
+    "image": "/images/List-SanPham/harry-potter.jpg",
+    "oldPrice": "1.750.000đ",
+    "salePercent": "-25%",
+    "currentPrice": "1.350.000đ"
+  },
+  {
+    "id": 10,
+    "title": "Boxset Sherlock Holmes (Bộ 3 Cuốn)",
+    "author": "Arthur Conan Doyle",
+    "image": "/images/List-SanPham/sherlockholmes.jpg",
+    "oldPrice": "456.000đ",
+    "salePercent": "-19%",
+    "currentPrice": "366.000đ"
+  },
+  {
+    "id": 11,
+    "title": "Bố Già",
+    "author": "Mario Puzo",
+    "image": "/images/List-SanPham/godfather.jpg",
+    "oldPrice": "250.000đ",
+    "salePercent": "-20%",
+    "currentPrice": "200.000đ"
+  }
+]
